@@ -1,0 +1,215 @@
+/* Improved Modern Clean Form CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #eef1f5;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  width: 100%;
+}
+
+/* Wrapper */
+.firstform {
+  width: 850px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+.firstform:hover {
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.18);
+}
+
+.firstform h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 22px;
+}
+
+/* Form */
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="file"],
+select {
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid #cfd4da;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+/* Radio buttons */
+.gender-group {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.gender-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #444;
+}
+
+input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #007bff;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  width: 50px;
+  height: 26px;
+  display: inline-block;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ccc;
+  border-radius: 26px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  left: 3px;
+  bottom: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background: #28a745;
+}
+
+input:checked + .slider:before {
+  transform: translateX(24px);
+}
+
+/* Terms */
+.terms-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -6px;
+  margin-bottom: 10px;
+}
+
+.terms-box a {
+  font-weight: 600;
+  color: #0056d6;
+}
+
+/* File input */
+input[type="file"] {
+  padding: 5px;
+  border: none;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  background: #e9e9e9;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: .3s;
+}
+button:hover {
+  background: #d6d6d6;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 16px;
+  background: #007bff;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  color: #fff;
+  opacity: 0.6;
+  cursor: not-allowed;
+  transition: 0.3s;
+}
+.submit-btn.enabled {
+  opacity: 1;
+  cursor: pointer;
+}
+
+/* Group Containers */
+.WorkingDiv,
+.StudentDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.showtoggle {
+  width: 380px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+}
